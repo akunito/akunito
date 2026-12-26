@@ -1,66 +1,26 @@
 # Diego Rueda Galán
 
-**Platform Engineer · Infrastructure-as-Code · AI Integration**
+Platform engineer in Warsaw, Poland.
 
-I bridge **SQL/ETL** (7+ years enterprise) and modern **Infrastructure-as-Code**. Operate a 9-node NixOS homelab, ship full-stack code (Rails 8, React 19, Rust), and treat **Claude Code + MCP** as load-bearing infrastructure — not as a chatbot.
+I've run NixOS since 2022. Today one flake configures every machine I use: desktops, laptops, a Windows (WSL) setup, a server and a NAS.
 
-📍 Warsaw, Poland · 🇪🇺 EU passport · 🏠 Fully remote · 🤝 B2B preferred
-📫 [portfolio](https://info.akunito.com) · [linkedin](https://www.linkedin.com/in/diego-rueda-galan/) · diego88aku@gmail.com
+Most of what I build starts as a problem on my own desk. First a tool for me, then tests, then a README so someone else can use it.
 
-> **Open to work** — UK / Ireland / EU / worldwide. Platform Engineer, SRE, or AI-Native Platform roles.
+I write code with Claude Code as co-author. I decide what gets built and how it should work, the agent writes a lot of it, and every change now goes through an audit and automated tests before it ships. Most commits carry the co-author line, so you can see it.
 
----
+## What I'm building
 
-## What I've built
+- **[Daneel](https://github.com/akunito/daneel)** — see and join the tmux sessions of all your machines, coding agents included, over plain SSH. Rust, standard library only, no cloud. In development, no release yet.
+- **[Burbuja](https://github.com/akunito/burbuja)** — browser extension that translates the text you select in a small bubble. Google first, Bing when Google doesn't answer, DeepL with your own key. No account, no telemetry. Install: [Chrome Web Store](https://chromewebstore.google.com/detail/burbuja/bikbfckafaadibncbjhbpljfbddojpnj) (Chrome, Brave) · [Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/burbuja-translate/) (Firefox, Zen).
+- **[nixos-codebase](https://github.com/akunito/nixos-codebase)** — my NixOS flake. A profile per machine, every optional module behind one flag, no hostname checks in shared code.
+- **[akunito.com](https://akunito.com)** — my portfolio: case studies of the infrastructure and automation work behind these repos.
+- **[Built](https://akunito.com/built)** — sites and apps you can open and use, live or in development.
+- **[Dreams](https://dreams.akunito.com)** — short stories about futures we may wake up in. The ideas are mine, the text is written with AI. One Rust program, posts as files, in English and Spanish.
 
-```mermaid
-flowchart LR
-  SHARED["One NixOS flake<br/>shared base · feature flags<br/>18 security modules"]
-  SHARED --> DESK["3 desktops · 3 laptops"]
-  SHARED --> SRV["VPS_PROD · NAS_PROD"]
-  SHARED --> LXC["7 Proxmox LXCs"]
-  SHARED --> MAC["nix-darwin macOS"]
+Also here: [AkuWM](https://github.com/akunito/AkuWM), a tiling window manager for Windows 11, and two game companions that run on Linux, [aion2-meter-releases](https://github.com/akunito/aion2-meter-releases) and [mnm-meter](https://github.com/akunito/mnm-meter).
 
-  style SHARED fill:#1a3a5c,color:#fff,stroke:#1a3a5c
-```
+## Reach me
 
-- **[my_nixos](https://github.com/akunito/my_nixos)** — 260 Nix files, 16 flake profiles, 18 security modules, 1,156-line zero-touch installer. Feature-flag architecture: zero hostname checks in shared modules.
-- **LiftCraft** (private) — Rails 8 + React 19 + TypeScript training platform with **45 analytics reports** in a strict `Analytics::Registry` whitelist, exposed one-tool-per-report via a companion **MCP server**. Zero LLM-generated SQL. 60 models · 41 controllers · 64 services · ~66k LOC.
-- **Self-hosted homelab** — 14 Docker Compose stacks on VPS + 21 containers on NAS (migrated TrueNAS SCALE → NixOS in 2026), production Prometheus/Grafana stack with 10+ exporters, PostgreSQL 17 multi-tenant (6 DBs, per-container ACLs, PgBouncer), Restic offsite backups over Tailscale.
-- **Claude Code as operator platform** — declarative NixOS module: 82 allow rules + 34 deny rules, pre/post-tool-use hooks for sensitive-file blocking, 32 custom slash-command skills, 6 path-scoped rule files that auto-load on glob match. 5 MCP servers wired (Plane, Perplexity, Grafana, Postgres, n8n). Same config across every node on the fleet.
-- **Network fabric** — WireGuard site-to-site (VPS ↔ pfSense) + self-hosted Headscale mesh (100.64.0.0/10) across every device I own. Nginx reverse proxy via the tunnel, split-DNS via pfSense, NFTables masquerade.
-- **NixOS Control Panel** (private) — 14k-line Rust workspace (Axum + Tauri v2) that drives remote Docker, Proxmox LXC ops, and NixOS dry-run + deploy over russh SSH. One binary, web + desktop.
+I'm looking for platform engineering or SRE work, remote from Warsaw.
 
-Full case studies with architecture diagrams on the [portfolio](https://info.akunito.com/projects).
-
----
-
-## Stack
-
-**Platform & IaC** · NixOS · Nix flakes · Home Manager · Docker (rootless) · Kubernetes (k3s, learning) · Terraform (learning) · SystemD
-**Observability** · Prometheus · Grafana · Uptime Kuma · Restic · 10+ custom exporters
-**Networking** · pfSense · WireGuard · Tailscale/Headscale · Nginx · Cloudflare Tunnel · NFTables · LUKS · Fail2Ban
-**Databases** · PostgreSQL 17 · PgBouncer · MS SQL Server · T-SQL · Redis · MariaDB · ETL · Power BI
-**Programming** · Ruby on Rails · React · TypeScript · Python · Rust · Bash · Nix
-**AI / LLM** · Claude Code (operator-level) · Model Context Protocol (MCP) · n8n · agent orchestration
-**Cloud** · AWS (RDS, EC2, S3) · Hetzner · Azure (basics)
-
----
-
-## Selected work
-
-📦 **[my_nixos](https://github.com/akunito/my_nixos)** — my flagship. 16 profiles from one flake.
-⌨️ **[SpinachKeyboardFramework](https://github.com/akunito/SpinachKeyboardFramework)** — cross-platform keybinding unifier (TypeScript).
-🛠 **[myScripts](https://github.com/akunito/myScripts)** — 68+ shell scripts for cross-platform system management.
-📊 **[CombineActuals](https://github.com/akunito/CombineActuals)** — Ruby ETL toolkit for SAP → data-warehouse pipelines.
-
-Many projects are private (LiftCraft, portfolio, Claude Code operator config, NixOS Control Panel, etc.) — happy to walk through in interviews.
-
----
-
-## Last mile
-
-- 📍 Based in Warsaw, Poland (EU passport — no visa friction within the EU).
-- 🏠 Fully remote; 3-month notice on current role, B2B overlap legal in Poland.
-- 💬 Best contact: **diego88aku@gmail.com** or via [LinkedIn](https://www.linkedin.com/in/diego-rueda-galan/).
-- 🗂 Living CV + full project write-ups: **[info.akunito.com](https://info.akunito.com)**.
+[LinkedIn](https://www.linkedin.com/in/diego-rueda-galan/) · diego88aku@gmail.com · [akunito.com](https://akunito.com)
